@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fadeandco.com/sitemap.xml
